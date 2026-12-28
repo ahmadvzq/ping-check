@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "pingcheck",
+  "version": "1.0.0",
+  "name": "Ping Check",
+  "environment": "*",
+  "entrypoints": { "main": ["ir.pingcheck.PingCheck"] },
+  "depends": { "minecraft": "1.19.2", "fabricloader": ">=0.14.9", "fabric-api": "*", "java": ">=17" }
+}
